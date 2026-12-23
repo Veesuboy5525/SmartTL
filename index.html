@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEXT CONVERT</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="maincontainer">
+    
+        <h1>SmartTL</h1>
+        <p>Enter Your Text</p>
+
+        <textarea id="input-text" placeholder="Write to your paragraph here..."></textarea>
+
+        <h3>Choose your format text type</h3>
+        <select id="format-type">
+            <option value="">Choose Format</option>
+            
+            <option value="capitalize">Capitalize</option>
+            <option value="uppercase">Upper Case</option>
+            <option value="lowercase">Lower Case</option>
+            <option value="title">Title Case</option>
+            <option value="sentence">Sentence case</option>
+            <option value="toggle">Toggale Case</option>
+
+    </select>
+
+      <h3>Choose Language</h3>
+
+            <label><input type="radio" name="language" value="en">English</label>
+            <label><input type="radio" name="language" value="hi">Hindi</label>
+            <label><input type="radio" name="language" value="pa">Panjabi</label>
+            <label><input type="radio" name="language" value="gu">Gujrati</label>
+            <label><input type="radio" name="language" value="ta">Tamil</label>
+            <label><input type="radio" name="language"value="ar">Arbi</label>
+            <label><input type="radio" name="language"value="fa">Farci</label>
+
+            <br><br>
+
+    <button id="convert-text">Convert Text</button>
+    <button id="covnert-lang">Convert Language</button>
+
+    <div id="output" class="output">
+        </div>
+
+    <button id="copybtn" onclick="textcopy()">Copy Paragraph</button>
+    <button id="clear" onclick="cleartext()">Clear Paragraph</button>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

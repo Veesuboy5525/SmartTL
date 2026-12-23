@@ -1,0 +1,166 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, hsl(195, 6%, 86%), #dedde0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+
+
+.maincontainer {
+    width: 100%;
+    max-width: 650px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+
+h1 {
+    text-align: center;
+    color: #5b4bce;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+
+
+p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+
+textarea {
+    width: 100%;
+    height: 140px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: vertical;
+    outline: none;
+}
+
+
+
+textarea:focus {
+    border-color: #764ba2;
+}
+
+
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* STEP 9: Select */
+
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* STEP 10: Buttons */
+
+button {
+    padding: 7px 13px;
+    border: none;
+    border-radius: 8px;
+    background: #5b4bce;
+    color: rgb(202, 206, 192);
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5b3b88;
+    transform: translateY(-3px);
+}
+
+/* STEP 11: Output */
+
+.output {
+    min-height: 100px;
+    margin-top: 25px;
+    padding: 15px;
+    border: 2px dashed #aaa;
+    border-radius: 10px;
+    background: #f8f7ff;
+}
+
+
+@media screen and (max-width:400px)
+{
+body{
+    padding: 15px 10px;
+    align-items: flex-start;
+}
+.maincontainer{
+    width: 100%;
+    padding: 20px 15px;
+    border-radius: 15px;
+}
+h1{
+    font-size: 23px;
+    padding-top: 20px;
+}
+
+p{
+    font-size: 15px;
+}
+textarea{
+    width: 100%;
+    height: 120px;
+    font-size: 14px;
+    padding: 10px;
+}
+select{
+    width: 100%;
+    font-size: 14px;
+}
+h3{
+        font-size: 16px;
+        margin-top: 20px;
+}
+label{
+    display: inline-block;
+    font-size: 13px;
+    margin: 6px 4px;
+}
+button{
+    width: 100%;
+    margin-top:12px;
+    font-size: 14px;
+}
+.output{
+    font-size: 14px;
+    min-height: 100px;
+}
+}
