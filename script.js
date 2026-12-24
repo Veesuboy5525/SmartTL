@@ -54,7 +54,7 @@ convertLang.addEventListener("click", async function () {
     let target = selectedLanguage.value;
 
     // Source language
-    let source = "en";
+    let source = "hi";
 
     try {
         output.innerText = "Translating...";
